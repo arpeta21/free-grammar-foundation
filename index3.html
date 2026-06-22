@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grammar Foundation Academy</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI, Arial, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    background:#1e5aa8;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+.layout{
+    display:flex;
+}
+
+.sidebar{
+    width:280px;
+    background:#1f2937;
+    height:100vh;
+    overflow-y:auto;
+    position:sticky;
+    top:0;
+}
+
+.sidebar h2{
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:12px 18px;
+    border-bottom:1px solid #374151;
+}
+
+.sidebar a:hover{
+    background:#1e5aa8;
+}
+
+.content{
+    flex:1;
+    padding:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1,h2,h3,h4{
+    color:#1e5aa8;
+    margin-bottom:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+table,th,td{
+    border:1px solid #ccc;
+}
+
+th,td{
+    padding:10px;
+}
+
+.quiz{
+    background:#eef6ff;
+    padding:15px;
+    border-left:5px solid #1e5aa8;
+    margin-top:15px;
+}
+
+.exercise{
+    background:#fff8e7;
+    padding:15px;
+    border-left:5px solid orange;
+    margin-top:15px;
+}
+
+.note{
+    background:#f0fff4;
+    padding:15px;
+    border-left:5px solid green;
+    margin-top:15px;
+}
+
+@media(max-width:900px){
+    .layout{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Grammar Foundation Academy</h1>
+<p>Complete English Grammar Learning Portal</p>
+</header>
+
+<div class="layout">
+
+<div class="sidebar">
+
+<h2>Contents</h2>
+
+<a href="#home">Home</a>
+<a href="#intro">Introduction</a>
+<a href="#parts">Parts of Speech</a>
+<a href="#noun">Nouns</a>
+<a href="#pronoun">Pronouns</a>
+<a href="#verb">Verbs</a>
+<a href="#adjective">Adjectives</a>
+<a href="#adverb">Adverbs</a>
+<a href="#preposition">Prepositions</a>
+<a href="#conjunction">Conjunctions</a>
+<a href="#interjection">Interjections</a>
+
+</div>
+
+<div class="content">
+
+<section id="home" class="card">
+
+<h2>Welcome to Grammar Foundation Academy</h2>
+
+<p>
+This free academy is designed to help students,
+professionals, and language learners master English grammar.
+</p>
+
+<p>
+Grammar is the foundation of effective communication.
+Understanding grammar helps you:
+</p>
+
+<ul>
+<li>Write professional emails</li>
+<li>Speak confidently</li>
+<li>Perform better in examinations</li>
+<li>Improve academic writing</li>
+<li>Enhance communication skills</li>
+</ul>
+
+<div class="note">
+
+<strong>Learning Roadmap</strong>
+
+<ol>
+<li>Introduction to Grammar</li>
+<li>Parts of Speech</li>
+<li>Sentence Structure</li>
+<li>Articles</li>
+<li>Subject-Verb Agreement</li>
+<li>Tenses</li>
+<li>Voice</li>
+<li>Speech</li>
+<li>Advanced Grammar</li>
+</ol>
+
+</div>
+
+</section>
+
+<section id="intro" class="card">
+
+<h2>Introduction to Grammar</h2>
+
+<p>
+Grammar is the set of rules that governs how words,
+phrases, and sentences are used in a language.
+</p>
+
+<h3>Why Grammar Matters</h3>
+
+<ul>
+<li>Ensures clarity</li>
+<li>Improves communication</li>
+<li>Reduces misunderstandings</li>
+<li>Improves writing quality</li>
+<li>Supports academic success</li>
+</ul>
+
+<h3>Example</h3>
+
+<p>Incorrect:</p>
+
+<p><strong>He go to school every day.</strong></p>
+
+<p>Correct:</p>
+
+<p><strong>He goes to school every day.</strong></p>
+
+<div class="exercise">
+
+<h4>Practice</h4>
+
+<p>Which sentence is correct?</p>
+
+<p>A. She walk to work.</p>
+<p>B. She walks to work.</p>
+
+<p><strong>Answer:</strong> B</p>
+
+</div>
+
+</section>
+
+<section id="parts" class="card">
+
+<h2>Parts of Speech</h2>
+
+<p>
+The Parts of Speech are categories of words based on their
+function within a sentence.
+</p>
+
+<table>
+
+<tr>
+<th>Part</th>
+<th>Purpose</th>
+</tr>
+
+<tr>
+<td>Noun</td>
+<td>Names a person, place, thing, or idea</td>
+</tr>
+
+<tr>
+<td>Pronoun</td>
+<td>Replaces a noun</td>
+</tr>
+
+<tr>
+<td>Verb</td>
+<td>Shows action or state</td>
+</tr>
+
+<tr>
+<td>Adjective</td>
+<td>Describes a noun</td>
+</tr>
+
+<tr>
+<td>Adverb</td>
+<td>Describes a verb, adjective, or adverb</td>
+</tr>
+
+<tr>
+<td>Preposition</td>
+<td>Shows relationships</td>
+</tr>
+
+<tr>
+<td>Conjunction</td>
+<td>Connects words or clauses</td>
+</tr>
+
+<tr>
+<td>Interjection</td>
+<td>Shows emotion</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="noun" class="card">
+
+<h2>Nouns</h2>
+
+<p>
+A noun is a word used to identify a person,
+place, thing, or idea.
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+<li>Teacher</li>
+<li>India</li>
+<li>Computer</li>
+<li>Happiness</li>
+<li>Mountain</li>
+<li>Library</li>
+</ul>
+
+<h3>Types of Nouns</h3>
+
+<table>
+
+<tr>
+<th>Type</th>
+<th>Example</th>
+</tr>
+
+<tr>
+<td>Proper Noun</td>
+<td>London</td>
+</tr>
+
+<tr>
+<td>Common Noun</td>
+<td>city</td>
+</tr>
+
+<tr>
+<td>Collective Noun</td>
+<td>team</td>
+</tr>
+
+<tr>
+<td>Abstract Noun</td>
+<td>honesty</td>
+</tr>
+
+<tr>
+<td>Concrete Noun</td>
+<td>table</td>
+</tr>
+
+</table>
+
+<div class="exercise">
+
+<h4>Exercise</h4>
+
+<p>Identify the nouns:</p>
+
+<p>The students visited the museum on Monday.</p>
+
+<p><strong>Answer:</strong></p>
+
+<ul>
+<li>students</li>
+<li>museum</li>
+<li>Monday</li>
+</ul>
+
+</div>
+
+<div class="quiz">
+
+<h4>Quiz</h4>
+
+<p>Which word is a noun?</p>
+
+<ul>
+<li>Quickly</li>
+<li>Beautiful</li>
+<li>Happiness ✓</li>
+<li>Run</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="pronoun" class="card">
+
+<h2>Pronouns</h2>
+
+<p>
+A pronoun replaces a noun to avoid repetition.
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+<li>I</li>
+<li>You</li>
+<li>He</li>
+<li>She</li>
+<li>It</li>
+<li>We</li>
+<li>They</li>
+</ul>
+
+<h3>Example</h3>
+
+<p>
+Sarah is a teacher.
+<strong>She</strong> teaches mathematics.
+</p>
+
+<h3>Types</h3>
+
+<ul>
+<li>Personal Pronouns</li>
+<li>Possessive Pronouns</li>
+<li>Demonstrative Pronouns</li>
+<li>Relative Pronouns</li>
+<li>Reflexive Pronouns</li>
+</ul>
+
+<div class="exercise">
+
+<h4>Exercise</h4>
+
+<p>Replace the noun with a pronoun:</p>
+
+<p>John is reading a book.</p>
+
+<p><strong>Answer:</strong> He is reading a book.</p>
+
+</div>
+
+</section>
+
+<section id="verb" class="card">
+
+<h2>Verbs</h2>
+
+<p>
+A verb expresses an action,
+occurrence, or state of being.
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+<li>Run</li>
+<li>Write</li>
+<li>Think</li>
+<li>Sleep</li>
+<li>Read</li>
+<li>Study</li>
+</ul>
+
+<h3>Action Verbs</h3>
+
+<p>Jump, swim, dance, sing.</p>
+
+<h3>State Verbs</h3>
+
+<p>Know, believe, love, understand.</p>
+
+<div class="exercise">
+
+<h4>Exercise</h4>
+
+<p>Identify the verb:</p>
+
+<p>The children play football.</p>
+
+<p><strong>Answer:</strong> play</p>
+
+</div>
+
+</section>
+
+<section id="adjective" class="card">
+
+<h2>Adjectives</h2>
+
+<p>
+Adjectives describe or modify nouns.
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+<li>Beautiful</li>
+<li>Tall</li>
+<li>Intelligent</li>
+<li>Blue</li>
+<li>Large</li>
+</ul>
+
+<h3>Example</h3>
+
+<p>
+The intelligent student solved the problem.
+</p>
+
+<h3>Types</h3>
+
+<ul>
+<li>Descriptive</li>
+<li>Possessive</li>
+<li>Demonstrative</li>
+<li>Quantitative</li>
+<li>Interrogative</li>
+</ul>
+
+</section>
+
+<section id="adverb" class="card">
+
+<h2>Adverbs</h2>
+
+<p>
+Adverbs modify verbs, adjectives,
+or other adverbs.
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+<li>Quickly</li>
+<li>Slowly</li>
+<li>Carefully</li>
+<li>Happily</li>
+<li>Silently</li>
+</ul>
+
+<p>
+He runs quickly.
+</p>
+
+</section>
+
+<section id="preposition" class="card">
+
+<h2>Prepositions</h2>
+
+<p>
+Prepositions show relationships
+between words.
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+<li>On</li>
+<li>In</li>
+<li>Under</li>
+<li>Behind</li>
+<li>Between</li>
+</ul>
+
+<p>
+The book is on the table.
+</p>
+
+</section>
+
+<section id="conjunction" class="card">
+
+<h2>Conjunctions</h2>
+
+<p>
+Conjunctions connect words,
+phrases, and clauses.
+</p>
+
+<h3>FANBOYS</h3>
+
+<ul>
+<li>For</li>
+<li>And</li>
+<li>Nor</li>
+<li>But</li>
+<li>Or</li>
+<li>Yet</li>
+<li>So</li>
+</ul>
+
+<p>
+I studied hard because I wanted to pass.
+</p>
+
+</section>
+
+<section id="interjection" class="card">
+
+<h2>Interjections</h2>
+
+<p>
+Interjections express emotions.
+</p>
+
+<h3>Examples</h3>
+
+<ul>
+<li>Wow!</li>
+<li>Ouch!</li>
+<li>Hurray!</li>
+<li>Alas!</li>
+<li>Oops!</li>
+</ul>
+
+<p>
+Wow! That is amazing.
+</p>
+
+</section>
+
+<!-- CONTINUE PART 2 HERE -->
